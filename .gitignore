@@ -1,0 +1,32 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment Secrets
+.env
+.env.*
+
+# Runtime Data, Biometric Photos & Generated Logs
+data/students/*
+!data/students/.gitkeep
+data/encodings/*
+!data/encodings/.gitkeep
+database/*.db
+database/*.db-*
+logs/*
+!logs/.gitkeep
